@@ -1,5 +1,5 @@
-streamlit==1.35.0
-tweepy==4.14.0
+streamlit==1.41.0
+tweepy==4.15.0
 pandas==2.2.2
 plotly==5.22.0
 requests==2.32.3
